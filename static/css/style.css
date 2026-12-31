@@ -1,7 +1,7 @@
 
-/* ================================
+/* =========================================
    GLOBAL STYLES
-================================ */
+========================================= */
 
 * {
     margin: 0;
@@ -30,9 +30,9 @@ a {
     margin: auto;
 }
 
-/* ================================
+/* =========================================
    COMMON SECTION HEADINGS
-================================ */
+========================================= */
 
 .services-section h2,
 .benefits-section h2,
@@ -40,11 +40,11 @@ a {
 .pricing-section h2,
 .faq-section h2,
 .contact-section h2 {
-    color: #1769aa;
+    color: #142b4a;
     font-size: 38px;
     font-weight: 700;
     text-align: center;
-    margin-bottom: 12px;
+    margin: 0 0 12px;
 }
 
 .services-section > p,
@@ -54,12 +54,12 @@ a {
     color: #687789;
     font-size: 18px;
     text-align: center;
-    margin-bottom: 30px;
+    margin-bottom: 22px;
 }
 
-/* ================================
+/* =========================================
    HERO SECTION
-================================ */
+========================================= */
 
 .hero-section {
     display: flex;
@@ -128,7 +128,7 @@ a {
 
 .btn-primary {
     background: #287fbd;
-    color: white;
+    color: #ffffff;
     border: 1px solid #287fbd;
 }
 
@@ -137,7 +137,7 @@ a {
 }
 
 .btn-secondary {
-    background: white;
+    background: #ffffff;
     color: #26364a;
     border: 1px solid #d4dce5;
 }
@@ -173,34 +173,25 @@ a {
     object-fit: contain;
 }
 
-/* ================================
+/* =========================================
    ACADEMIC SERVICES
-================================ */
+========================================= */
 
 .services-section {
-    padding: 38px 7% 28px;
+    padding: 38px 7%;
     background: #ffffff;
     text-align: center;
-}
-
-.services-section h2 {
-    color: #1769aa;
-    margin-bottom: 10px;
-}
-
-.services-section > p {
-    margin-bottom: 25px;
 }
 
 .service-cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    gap: 18px;
     margin-top: 20px;
 }
 
 .service-card {
-    padding: 28px;
+    padding: 22px;
     min-height: 190px;
     border-radius: 17px;
     text-align: left;
@@ -226,7 +217,7 @@ a {
 .service-card h3 {
     color: #205b89;
     font-size: 23px;
-    margin-bottom: 12px;
+    margin: 12px 0 8px;
 }
 
 .service-card:nth-child(2) h3 {
@@ -240,6 +231,13 @@ a {
 .service-card p {
     color: #536579;
     font-size: 16px;
+    margin: 5px 0 0;
+}
+
+.service-card svg,
+.service-card img {
+    max-width: 55px;
+    max-height: 55px;
 }
 
 .service-card:hover {
@@ -247,30 +245,26 @@ a {
     box-shadow: 0 8px 20px rgba(30, 70, 110, 0.10);
 }
 
-/* ================================
+/* =========================================
    WHY CHOOSE US
-================================ */
+========================================= */
 
 .benefits-section {
-    padding: 38px 7% 45px;
+    padding: 38px 7%;
     background: #eaf3fb;
     text-align: center;
-}
-
-.benefits-section h2 {
-    margin-bottom: 10px;
 }
 
 .benefit-cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    gap: 18px;
     margin-top: 22px;
 }
 
 .benefit-card {
     background: #ffffff;
-    padding: 28px 22px;
+    padding: 22px;
     border-radius: 14px;
     border: 1px solid #dce7f0;
     box-shadow: 0 4px 12px rgba(30, 70, 110, 0.05);
@@ -285,20 +279,21 @@ a {
 .benefit-card h3 {
     color: #287fbd;
     font-size: 22px;
-    margin-bottom: 12px;
+    margin: 12px 0 8px;
 }
 
 .benefit-card p {
     color: #687789;
     font-size: 16px;
+    margin: 5px 0 0;
 }
 
-/* ================================
+/* =========================================
    HOW IT WORKS
-================================ */
+========================================= */
 
 .process-section {
-    padding: 45px 7%;
+    padding: 38px 7%;
     background: #ffffff;
     text-align: center;
 }
@@ -306,7 +301,7 @@ a {
 .process-cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    gap: 18px;
     margin-top: 25px;
 }
 
@@ -314,57 +309,58 @@ a {
     background: #f4f8fc;
     border: 1px solid #e0e9f2;
     border-radius: 14px;
-    padding: 28px 20px;
+    padding: 22px;
 }
 
 .process-cards h3 {
     color: #287fbd;
     font-size: 21px;
-    margin-bottom: 12px;
+    margin: 12px 0 8px;
 }
 
 .process-cards p {
     color: #687789;
+    margin: 5px 0 0;
 }
 
-/* ================================
+/* =========================================
    PRICING CTA
-================================ */
+========================================= */
 
 .pricing-section {
-    padding: 45px 7%;
+    padding: 35px 7%;
     text-align: center;
     background: #dceefa;
-}
-
-.pricing-section h2 {
-    color: #1769aa;
 }
 
 .pricing-section .btn-primary {
     margin-top: 5px;
 }
 
-/* ================================
+/* =========================================
    FAQ SECTION
-================================ */
+========================================= */
 
 .faq-section {
-    padding: 45px 7%;
+    padding: 38px 7%;
     background: #ffffff;
 }
 
 .faq-section h2 {
-    margin-bottom: 28px;
+    margin-bottom: 12px;
 }
 
 .faq-section > div {
     max-width: 1050px;
     margin: 15px auto;
-    padding: 22px 25px;
+    padding: 18px;
     border: 1px solid #dce7f0;
     border-radius: 12px;
     background: #f8fbfe;
+}
+
+.faq-section .faq-item {
+    margin-bottom: 12px;
 }
 
 .faq-section h3 {
@@ -377,228 +373,72 @@ a {
     color: #687789;
 }
 
-/* ================================
+/* =========================================
    CONTACT CTA
-================================ */
+========================================= */
 
 .contact-section {
-    padding: 45px 7%;
+    padding: 35px 7%;
     text-align: center;
     background: #e2f4ed;
-}
-
-.contact-section h2 {
-    color: #1769aa;
 }
 
 .contact-section .btn-primary {
     margin-top: 5px;
 }
 
-/* ================================
-   HEADER / NAVBAR
-================================ */
-
-header,
-.site-header,
-.navbar {
-    background: #ffffff;
-}
-
-header,
-.site-header {
-    border-bottom: 1px solid #e2eaf2;
-}
-
-.navbar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 15px 5%;
-}
-
-.navbar a {
-    color: #26364a;
-}
-
-.navbar a:hover {
-    color: #287fbd;
-}
-
-/* ================================
-   FOOTER
-================================ */
-
-footer,
-.site-footer {
-    background: #172640;
-    color: #ffffff;
-    text-align: center;
-    padding: 45px 5% 25px;
-}
-
-footer h2,
-footer h3,
-.site-footer h2,
-.site-footer h3 {
-    color: #ffffff;
-    margin-bottom: 15px;
-}
-
-footer p,
-.site-footer p {
-    color: #d6dfeb;
-    margin-bottom: 15px;
-}
-
-footer a,
-.site-footer a {
-    color: #ffffff;
-    margin: 0 12px;
-}
-
-footer a:hover,
-.site-footer a:hover {
-    color: #75bfff;
-}
-
-/* ================================
-   RESPONSIVE DESIGN
-================================ */
-
-@media (max-width: 992px) {
-    .hero-content h1 {
-        font-size: 42px;
-    }
-
-    .service-cards,
-    .benefit-cards,
-    .process-cards {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 768px) {
-    .hero-section {
-        flex-direction: column;
-        padding: 40px 6%;
-    }
-
-    .hero-content h1 {
-        font-size: 36px;
-    }
-
-    .hero-stats {
-        gap: 25px;
-    }
-
-    .service-cards,
-    .benefit-cards,
-    .process-cards {
-        grid-template-columns: 1fr;
-    }
-
-    .services-section,
-    .benefits-section,
-    .process-section,
-    .pricing-section,
-    .faq-section,
-    .contact-section {
-        padding: 32px 6%;
-    }
-
-    .services-section h2,
-    .benefits-section h2,
-    .process-section h2,
-    .pricing-section h2,
-    .faq-section h2,
-    .contact-section h2 {
-        font-size: 30px;
-    }
-}
-
-@media (max-width: 480px) {
-    .hero-content h1 {
-        font-size: 30px;
-    }
-
-    .hero-stats {
-        gap: 18px;
-    }
-
-    .hero-stats h2 {
-        font-size: 24px;
-    }
-
-    .hero-buttons {
-        flex-direction: column;
-    }
-
-    .btn-primary,
-    .btn-secondary {
-        text-align: center;
-    }
-
-    .service-card,
-    .benefit-card {
-        padding: 22px;
-    }
-}
-
-
-/* ==============================
-   COMMON HEADER
-============================== */
+/* =========================================
+   HEADER AND NAVIGATION
+========================================= */
 
 .site-header {
     width: 100%;
-    background: #142b4a;
-    padding: 12px 0;
+    background: #ffffff;
+    padding: 9px 0;
     margin: 0;
+    border-bottom: 1px solid #e3eaf2;
+    box-shadow: 0 2px 8px rgba(20, 43, 74, 0.06);
 }
 
 .header-container {
     max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 25px;
+    min-height: 48px;
+    padding: 0 10px 0 0;
+    margin: auto;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 25px;
+    gap: 20px;
 }
 
 .brand-logo {
     display: inline-flex;
     align-items: center;
-    gap: 10px;
-    color: #ffffff;
-    text-decoration: none;
-    font-size: 21px;
+    gap: 9px;
+    color: #142b4a;
+    font-size: 20px;
     font-weight: 700;
+    text-decoration: none;
     white-space: nowrap;
 }
 
 .brand-icon {
-    width: 38px;
-    height: 38px;
+    width: 35px;
+    height: 35px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    background: #287fba;
-    border-radius: 9px;
+    background: #247db5;
+    border-radius: 8px;
     flex-shrink: 0;
 }
 
 .brand-icon svg {
-    width: 25px;
-    height: 25px;
+    width: 23px;
+    height: 23px;
     display: block;
     stroke: #ffffff;
 }
-
-/* ==============================
-   NAVIGATION BAR
-============================== */
 
 .main-navbar {
     display: flex;
@@ -608,7 +448,7 @@ footer a:hover,
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 22px;
+    gap: 8px;
     list-style: none;
     padding: 0;
     margin: 0;
@@ -620,49 +460,53 @@ footer a:hover,
 }
 
 .nav-links a {
-    color: #e8f1fb;
+    display: inline-block;
+    color: #203b5b;
+    font-size: 14px;
+    font-weight: 600;
     text-decoration: none;
-    font-size: 15px;
-    font-weight: 500;
-    transition: 0.3s ease;
+    padding: 9px 13px;
+    border-radius: 6px;
+    transition: all 0.25s ease;
 }
 
 .nav-links a:hover {
-    color: #69c3ff;
+    color: #ffffff;
+    background: #247db5;
 }
 
 .nav-links .nav-login {
-    padding: 8px 17px;
-    border: 1px solid #69b9ed;
-    border-radius: 6px;
-}
-
-.nav-links .nav-register {
-    padding: 9px 18px;
-    background: #2788c5;
-    color: #ffffff;
-    border-radius: 6px;
+    border: 1px solid #247db5;
+    color: #247db5;
+    padding: 8px 16px;
 }
 
 .nav-links .nav-login:hover {
-    background: #24466c;
     color: #ffffff;
+    background: #142b4a;
+    border-color: #142b4a;
+}
+
+.nav-links .nav-register {
+    background: #247db5;
+    color: #ffffff;
+    padding: 9px 16px;
 }
 
 .nav-links .nav-register:hover {
-    background: #176da8;
+    background: #142b4a;
     color: #ffffff;
 }
 
-/* ==============================
+/* =========================================
    FOOTER
-============================== */
+========================================= */
 
 .site-footer {
     background: #142b4a;
     color: #e5edf7;
     text-align: center;
-    padding: 32px 20px 20px;
+    padding: 27px 20px 16px;
     margin: 0;
 }
 
@@ -674,28 +518,29 @@ footer a:hover,
 .site-footer h3 {
     color: #ffffff;
     font-size: 21px;
-    margin: 0 0 12px;
+    margin: 0 0 10px;
 }
 
 .site-footer p {
     color: #c5d2e2;
     font-size: 14px;
     line-height: 1.6;
-    margin: 8px 0 16px;
+    margin: 8px 0 12px;
 }
 
 .footer-links {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 25px;
-    margin: 18px 0;
+    gap: 22px;
+    margin: 14px 0;
 }
 
 .footer-links a {
     color: #e5edf7;
     text-decoration: none;
     font-size: 14px;
+    transition: color 0.25s ease;
 }
 
 .footer-links a:hover {
@@ -704,469 +549,13 @@ footer a:hover,
 
 .site-footer .copyright {
     border-top: 1px solid #304967;
-    padding-top: 15px;
-    margin: 18px 0 0;
-}
-
-/* ==============================
-   REDUCE SECTION SPACING
-============================== */
-
-.services-section,
-.benefits-section,
-.process-section,
-.faq-section {
-    padding-top: 48px !important;
-    padding-bottom: 48px !important;
-}
-
-.pricing-section,
-.contact-section {
-    padding-top: 45px !important;
-    padding-bottom: 45px !important;
-}
-
-.services-section h2,
-.benefits-section h2,
-.process-section h2,
-.faq-section h2 {
-    margin-top: 0;
-    margin-bottom: 18px;
-}
-
-.service-cards,
-.benefit-cards,
-.process-cards {
-    gap: 22px;
-}
-
-/* Keep service icons at a reasonable size */
-.service-card svg,
-.service-card img {
-    max-width: 55px;
-    max-height: 55px;
-}
-
-/* ==============================
-   RESPONSIVE DESIGN
-============================== */
-
-@media (max-width: 768px) {
-    .header-container {
-        flex-direction: column;
-        gap: 14px;
-    }
-
-    .nav-links {
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 13px;
-    }
-
-    .brand-logo {
-        font-size: 19px;
-    }
-
-    .services-section,
-    .benefits-section,
-    .process-section,
-    .faq-section {
-        padding: 35px 15px !important;
-    }
-
-    .pricing-section,
-    .contact-section {
-        padding: 35px 15px !important;
-    }
-
-    .footer-links {
-        gap: 15px;
-    }
-}
-
-@media (max-width: 480px) {
-    .nav-links {
-        gap: 10px;
-    }
-
-    .nav-links a {
-        font-size: 13px;
-    }
-
-    .brand-logo {
-        font-size: 17px;
-    }
-}
-
-
-/* =========================================
-   FINAL HEADER DESIGN
-========================================= */
-
-.site-header {
-    background: #ffffff !important;
-    padding: 9px 0 !important;
-    margin: 0 !important;
-    min-height: 0 !important;
-    border-bottom: 1px solid #e3eaf2;
-    box-shadow: 0 2px 8px rgba(20, 43, 74, 0.06);
-}
-
-.header-container {
-    max-width: 1200px !important;
-    min-height: 48px !important;
-    padding: 0 24px !important;
-    margin: auto !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: space-between !important;
-    gap: 20px !important;
-}
-
-.brand-logo {
-    color: #142b4a !important;
-    font-size: 20px !important;
-    font-weight: 700 !important;
-    text-decoration: none !important;
-    display: flex !important;
-    align-items: center !important;
-    gap: 9px !important;
-}
-
-.brand-icon {
-    width: 35px !important;
-    height: 35px !important;
-    background: #247db5 !important;
-    border-radius: 8px !important;
-}
-
-.brand-icon svg {
-    width: 23px !important;
-    height: 23px !important;
-    stroke: #ffffff !important;
+    padding-top: 12px;
+    margin: 14px 0 0;
 }
 
 /* =========================================
-   NAVIGATION
+   LOGIN AND REGISTER PAGES
 ========================================= */
-
-.main-navbar {
-    display: flex !important;
-    align-items: center !important;
-}
-
-.nav-links {
-    display: flex !important;
-    align-items: center !important;
-    gap: 8px !important;
-    padding: 0 !important;
-    margin: 0 !important;
-    list-style: none !important;
-}
-
-.nav-links li {
-    margin: 0 !important;
-    padding: 0 !important;
-}
-
-.nav-links a {
-    display: inline-block !important;
-    color: #203b5b !important;
-    font-size: 14px !important;
-    font-weight: 600 !important;
-    text-decoration: none !important;
-    padding: 9px 13px !important;
-    border-radius: 6px !important;
-    transition: all 0.25s ease !important;
-}
-
-.nav-links a:hover {
-    color: #ffffff !important;
-    background: #247db5 !important;
-}
-
-.nav-links .nav-login {
-    border: 1px solid #247db5 !important;
-    color: #247db5 !important;
-    padding: 8px 16px !important;
-}
-
-.nav-links .nav-login:hover {
-    color: #ffffff !important;
-    background: #142b4a !important;
-    border-color: #142b4a !important;
-}
-
-.nav-links .nav-register {
-    background: #247db5 !important;
-    color: #ffffff !important;
-    padding: 9px 16px !important;
-}
-
-.nav-links .nav-register:hover {
-    background: #142b4a !important;
-    color: #ffffff !important;
-}
-
-/* =========================================
-   ALL SECTION HEADINGS
-========================================= */
-
-.services-section h2,
-.benefits-section h2,
-.process-section h2,
-.faq-section h2,
-.pricing-section h2,
-.contact-section h2 {
-    color: #142b4a !important;
-}
-
-/* =========================================
-   REDUCE SECTION SPACING
-========================================= */
-
-.services-section,
-.benefits-section,
-.process-section,
-.faq-section {
-    padding-top: 38px !important;
-    padding-bottom: 38px !important;
-    margin-top: 0 !important;
-    margin-bottom: 0 !important;
-}
-
-.pricing-section,
-.contact-section {
-    padding-top: 35px !important;
-    padding-bottom: 35px !important;
-    margin-top: 0 !important;
-    margin-bottom: 0 !important;
-}
-
-.services-section h2,
-.benefits-section h2,
-.process-section h2,
-.faq-section h2 {
-    margin-top: 0 !important;
-    margin-bottom: 12px !important;
-}
-
-.services-section > p,
-.benefits-section > p {
-    margin-top: 0 !important;
-    margin-bottom: 22px !important;
-}
-
-.service-cards,
-.benefit-cards,
-.process-cards {
-    gap: 18px !important;
-}
-
-/* =========================================
-   CARD SPACING
-========================================= */
-
-.service-card,
-.benefit-card,
-.process-card {
-    padding: 22px !important;
-}
-
-.service-card h3,
-.benefit-card h3,
-.process-card h3 {
-    margin-top: 12px !important;
-    margin-bottom: 8px !important;
-}
-
-.service-card p,
-.benefit-card p,
-.process-card p {
-    margin-top: 5px !important;
-    margin-bottom: 0 !important;
-}
-
-/* =========================================
-   FAQ SPACING
-========================================= */
-
-.faq-section .faq-item {
-    margin-bottom: 12px !important;
-    padding: 18px !important;
-}
-
-/* =========================================
-   FOOTER
-========================================= */
-
-.site-footer {
-    background: #142b4a !important;
-    padding: 27px 20px 16px !important;
-    margin: 0 !important;
-    text-align: center !important;
-}
-
-.site-footer h3 {
-    color: #ffffff !important;
-    margin: 0 0 10px !important;
-}
-
-.site-footer p {
-    margin: 8px 0 12px !important;
-}
-
-.footer-links {
-    gap: 22px !important;
-    margin: 14px 0 !important;
-}
-
-.footer-links a {
-    color: #e5edf7 !important;
-    transition: color 0.25s ease !important;
-}
-
-.footer-links a:hover {
-    color: #69c3ff !important;
-}
-
-.site-footer .copyright {
-    margin-top: 14px !important;
-    padding-top: 12px !important;
-}
-
-/* =========================================
-   RESPONSIVE DESIGN
-========================================= */
-
-@media (max-width: 768px) {
-    .header-container {
-        flex-direction: column !important;
-        gap: 10px !important;
-    }
-
-    .nav-links {
-        flex-wrap: wrap !important;
-        justify-content: center !important;
-        gap: 5px !important;
-    }
-
-    .nav-links a {
-        font-size: 13px !important;
-        padding: 8px 10px !important;
-    }
-
-    .services-section,
-    .benefits-section,
-    .process-section,
-    .faq-section,
-    .pricing-section,
-    .contact-section {
-        padding: 30px 15px !important;
-    }
-
-    .service-cards,
-    .benefit-cards,
-    .process-cards {
-        gap: 14px !important;
-    }
-}
-
-@media (max-width: 480px) {
-    .brand-logo {
-        font-size: 17px !important;
-    }
-
-    .footer-links {
-        gap: 12px !important;
-    }
-}
-
-/* Move brand logo slightly left */
-.header-container {
-    padding-left: 0 !important;
-    padding-right: 10px !important;
-}
-
-
-/* Register and Login Pages */
-
-.auth-section {
-    min-height: 75vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 50px 20px;
-    background: #f0f8ff;
-}
-
-.auth-card {
-    width: 100%;
-    max-width: 450px;
-    padding: 35px;
-    background: #ffffff;
-    border-radius: 14px;
-    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
-}
-
-.auth-card h1 {
-    color: #1e2f46;
-    text-align: center;
-    margin-bottom: 10px;
-}
-
-.auth-card > p {
-    color: #667085;
-    text-align: center;
-    margin-bottom: 25px;
-}
-
-.auth-card label {
-    display: block;
-    color: #1e2f46;
-    font-weight: 600;
-    margin: 15px 0 7px;
-}
-
-.auth-card input {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #d5dce5;
-    border-radius: 7px;
-    outline: none;
-}
-
-.auth-card input:focus {
-    border-color: #2785b8;
-}
-
-.auth-card button {
-    width: 100%;
-    padding: 13px;
-    margin-top: 22px;
-    border: none;
-    border-radius: 7px;
-    background: #2785b8;
-    color: white;
-    font-weight: 600;
-    cursor: pointer;
-}
-
-.auth-card button:hover {
-    background: #1e648e;
-}
-
-.auth-card .auth-switch {
-    margin-top: 20px;
-    margin-bottom: 0;
-}
-
-.auth-switch a {
-    color: #2785b8;
-    font-weight: 600;
-    text-decoration: none;
-}
-
 
 .auth-section {
     min-height: 55vh;
@@ -1181,7 +570,7 @@ footer a:hover,
     width: 100%;
     max-width: 520px;
     padding: 35px;
-    background: #fff;
+    background: #ffffff;
     border-radius: 14px;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
 }
@@ -1217,47 +606,14 @@ footer a:hover,
     border-radius: 7px;
     font-size: 14px;
     box-sizing: border-box;
+    background-color: #ffffff;
 }
 
-.form-group input:focus,
-.form-group select:focus {
-    outline: none;
-    border-color: #247db5;
-}
-
-.auth-btn {
-    width: 100%;
-    padding: 13px;
-    border: none;
-    border-radius: 7px;
-    background: #247db5;
-    color: white;
-    font-size: 16px;
-    font-weight: 600;
-    cursor: pointer;
-}
-
-.auth-switch {
-    margin-top: 20px;
-    text-align: center;
-}
-
-.auth-switch a {
-    color: #247db5;
-    font-weight: 600;
-}
-
-@media (max-width: 600px) {
-    .auth-card {
-        padding: 24px 18px;
-    }
-}
-
-.auth-card .form-group input:focus,
-.auth-card .form-group select:focus {
+.auth-card input:focus,
+.auth-card select:focus {
     outline: none;
     border: 1px solid #247db5;
-    background-color: #fff;
+    background-color: #ffffff;
     box-shadow: none;
 }
 
@@ -1271,10 +627,168 @@ footer a:hover,
     transition: background-color 9999s ease-in-out 0s;
 }
 
-.auth-card input:focus,
-.auth-card select:focus {
-    background-color: #ffffff !important;
-    outline: none;
-    border: 1px solid #247db5 !important;
-    box-shadow: none;
+.auth-card button,
+.auth-btn {
+    width: 100%;
+    padding: 13px;
+    margin-top: 22px;
+    border: none;
+    border-radius: 7px;
+    background: #247db5;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.auth-card button:hover,
+.auth-btn:hover {
+    background: #1e648e;
+}
+
+.auth-card .auth-switch,
+.auth-switch {
+    margin-top: 20px;
+    margin-bottom: 0;
+    text-align: center;
+}
+
+.auth-switch a {
+    color: #247db5;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 992px) {
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .service-cards,
+    .benefit-cards,
+    .process-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        flex-direction: column;
+        padding: 40px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-image {
+        max-width: 100%;
+    }
+
+    .hero-stats {
+        gap: 25px;
+    }
+
+    .service-cards,
+    .benefit-cards,
+    .process-cards {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .header-container {
+        flex-direction: column;
+        gap: 10px;
+        padding: 0 15px;
+    }
+
+    .brand-logo {
+        font-size: 19px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+        padding: 8px 10px;
+    }
+
+    .services-section,
+    .benefits-section,
+    .process-section,
+    .faq-section,
+    .pricing-section,
+    .contact-section {
+        padding: 30px 15px;
+    }
+
+    .services-section h2,
+    .benefits-section h2,
+    .process-section h2,
+    .pricing-section h2,
+    .faq-section h2,
+    .contact-section h2 {
+        font-size: 30px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+
+    .auth-card {
+        padding: 24px 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-stats {
+        gap: 18px;
+    }
+
+    .hero-stats h2 {
+        font-size: 24px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        text-align: center;
+    }
+
+    .service-card,
+    .benefit-card {
+        padding: 22px;
+    }
+
+    .brand-logo {
+        font-size: 17px;
+    }
+
+    .nav-links {
+        gap: 5px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+        padding: 7px 9px;
+    }
+
+    .footer-links {
+        gap: 12px;
+    }
 }
