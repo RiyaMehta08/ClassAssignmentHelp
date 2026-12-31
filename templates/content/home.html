@@ -1,19 +1,200 @@
 
 {% extends 'base.html' %}
+{% load static %}
 
 {% block title %}Home | Class Assignment Help{% endblock %}
 
 {% block content %}
 
-<section>
-    <h1>Welcome to Class Assignment Help</h1>
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="hero-content">
 
-    <p>
-        Get academic support for your assignments
-        with simple and reliable services.
-    </p>
+        <span class="hero-badge">
+            Trusted Academic Assistance
+        </span>
 
-    <p>Explore our services and get started today.</p>
+        <h1>
+            Expert Academic
+            <span>Assistance</span>
+            When You Need It
+        </h1>
+
+        <p>
+            Get professional help with assignments, essays,
+            research papers, and more from our team of
+            qualified academic experts.
+        </p>
+
+        <div class="hero-benefits">
+            <span>✓ 24/7 Support</span>
+            <span>✓ Expert Guidance</span>
+            <span>✓ Quality Work</span>
+            <span>✓ On-Time Delivery</span>
+        </div>
+
+        <div class="hero-buttons">
+            <a href="/orders/" class="btn-primary">
+                Get Expert Help Now
+            </a>
+
+            <a href="/contact/" class="btn-secondary">
+                Chat with Expert
+            </a>
+        </div>
+
+        <div class="hero-stats">
+            <div>
+                <h2>98%</h2>
+                <p>Success Rate</p>
+            </div>
+
+            <div>
+                <h2>50K+</h2>
+                <p>Happy Students</p>
+            </div>
+
+            <div>
+                <h2>24/7</h2>
+                <p>Support</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+    <img src="{% static 'images/hero-student.png' %}"
+     alt="Student studying with laptop">
+    </div>
+</section>
+
+
+<!-- Services Section -->
+<section class="services-section" id="services">
+    <h2>Our Academic Services</h2>
+    <p>Explore our academic assistance services.</p>
+
+    <div class="service-cards">
+
+        <!-- Assignment Help -->
+        <div class="service-card assignment-card">
+            <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="1.8"
+                     stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <path d="M14 2v6h6M8 13h8M8 17h8"/>
+                </svg>
+            </div>
+            <h3>Assignment Help</h3>
+            <p>Get guidance with your academic assignments.</p>
+        </div>
+
+        <!-- Essay Writing -->
+        <div class="service-card essay-card">
+            <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="1.8"
+                     stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 20h9"/>
+                    <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4Z"/>
+                </svg>
+            </div>
+            <h3>Essay Writing</h3>
+            <p>Get support with essays and written tasks.</p>
+        </div>
+
+        <!-- Research Papers -->
+        <div class="service-card research-card">
+            <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="1.8"
+                     stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/>
+                    <path d="M8 7h8M8 11h8"/>
+                </svg>
+            </div>
+            <h3>Research Papers</h3>
+            <p>Get assistance with research-based work.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Benefits Section -->
+<section class="benefits-section">
+    <h2>Why Choose Us?</h2>
+    <p>Reliable support to make your academic journey easier.</p>
+
+    <div class="benefit-cards">
+        <div class="benefit-card">
+            <h3>Expert Support</h3>
+            <p>Get assistance from experienced professionals.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>On-Time Delivery</h3>
+            <p>We value your deadlines and time.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>Quality Assistance</h3>
+            <p>Receive carefully prepared academic support.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Process Section -->
+<section class="process-section">
+    <h2>How It Works</h2>
+
+    <div class="process-cards">
+        <div>
+            <h3>01. Submit Requirements</h3>
+            <p>Share your assignment details with us.</p>
+        </div>
+
+        <div>
+            <h3>02. Confirm Your Order</h3>
+            <p>Review the service and pricing details.</p>
+        </div>
+
+        <div>
+            <h3>03. Track Your Request</h3>
+            <p>Follow the progress of your request.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Pricing CTA -->
+<section class="pricing-section" id="pricing">
+    <h2>Looking for Affordable Academic Support?</h2>
+    <p>Explore our services and pricing options.</p>
+    <a href="/#pricing" class="btn-primary">Explore Pricing</a>
+</section>
+
+<!-- FAQ Preview -->
+<section class="faq-section">
+    <h2>Frequently Asked Questions</h2>
+
+    <div>
+        <h3>How can I submit my assignment?</h3>
+        <p>You can submit your requirements through our order section.</p>
+    </div>
+
+    <div>
+        <h3>Can I track my request?</h3>
+        <p>Yes, you will be able to track your request through your account.</p>
+    </div>
+</section>
+
+<!-- Contact CTA -->
+<section class="contact-section">
+    <h2>Need Help with Your Assignment?</h2>
+    <p>Contact us for more information and assistance.</p>
+    <a href="/contact/" class="btn-primary">Contact Us</a>
 </section>
 
 {% endblock %}
